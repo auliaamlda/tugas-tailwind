@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas Mandiri Tailwind CSS</title>
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-[#fde8ef] text-slate-800 antialiased">
+    <header class="border-b border-pink-100 bg-white">
+      <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
+        <div class="text-lg font-bold tracking-tight text-slate-900">
+          Home
+        </div>
+        <nav class="flex gap-6 text-sm font-medium text-slate-600">
+          <a href="#tentang" class="hover:text-slate-900">Tentang</a>
+          <a href="#galeri" class="hover:text-slate-900">Galeri</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="mx-auto max-w-5xl px-4 py-10">
+      <div id="tentang" class="flex flex-col items-center gap-8 rounded-2xl bg-purple-50 p-6 shadow-sm md:flex-row md:p-10">
+        <div class="flex-1 space-y-4 text-center md:text-left">
+          <div class="inline-block rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold text-sky-700">
+            Tailwind CSS CLI
+          </div>
+          <h1 class="text-3xl font-bold tracking-tight text-slate-900 lg:text-4xl">
+            Selamat Datang di Halaman Tugas Mandiri Tailwind CSS
+          </h1>
+          <p class="leading-relaxed text-slate-600">
+            Halaman ini dibuat untuk memenuhi Tugas Mandiri Pembelajaran Tailwind CSS
+            dengan kombinasi Flexbox dan utility responsive agar nyaman dilihat di HP,
+            tablet, maupun laptop.
+          </p>
+        </div>
+
+        <div class="w-full md:w-1/2">
+          <img
+            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80"
+            alt="Laptop di meja kerja"
+            class="h-60 w-full rounded-xl object-cover sm:h-72"
+          />
+        </div>
+      </div>
+      --flexbox 3--
+      <div id="galeri" class="mt-10"> 
+        <h2 class="mb-4 text-xl font-bold text-slate-900">Flexbox</h2>
+        <div class="flex flex-col gap-5 sm:flex-row sm:flex-wrap">
+          <div class="flex flex-1 flex-col rounded-xl bg-purple-50 p-5 shadow-sm sm:min-w-[240px]">
+            <h3 class="font-semibold text-slate-900">Responsive:</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              tampil rapi di HP, tablet, dan laptop.
+            </p>
+          </div>
+
+          <div class="flex flex-1 flex-col rounded-xl bg-purple-50 p-5 shadow-sm sm:min-w-[240px]">
+            <h3 class="font-semibold text-slate-900">Flexbox Utility</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Mengatur perataan dan jarak antar elemen memakai flex, items-center, dan gap.
+            </p>
+          </div>
+
+          <div class="flex flex-1 flex-col rounded-xl bg-purple-50 p-5 shadow-sm sm:min-w-[240px]">
+            <h3 class="font-semibold text-slate-900">Flexbox</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Tata letak fleksibel dan rapih.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
